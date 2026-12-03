@@ -2,7 +2,7 @@
 boto3>=1.44.9
 
 # PDF and image processing
-PyMuPDF>=2.1
+PyMuPDF>=2.2
 Pillow>=13.0.0
 
 # Web scraping dependencies
