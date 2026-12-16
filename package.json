@@ -27,7 +27,7 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.0",
     "@vitest/ui": "^5.1.2",
     "happy-dom": "^21.0.4",
     "typescript": "^7.0.2",
