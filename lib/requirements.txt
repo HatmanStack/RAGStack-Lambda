@@ -1,5 +1,5 @@
 # Core AWS SDK
-boto3>=1.44.23
+boto3>=1.45.5
 
 # PDF and image processing
 PyMuPDF>=2.2
