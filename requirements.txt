@@ -20,7 +20,7 @@ lxml>=6.2.1
 # Testing
 pytest>=9.2.0,<10
 pytest-cov>=4.1.0,<6.0
-pytest-xdist>=3.8.0  # For parallel test execution
+pytest-xdist>=3.9.0  # For parallel test execution
 pytest-asyncio>=1.5.0
 
 # Local Lambda testing
